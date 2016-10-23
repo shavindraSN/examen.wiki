@@ -1,5 +1,3 @@
-# Managing Versions on Configuration files
-
 ## General Instructions
 
 1. Only the boilerplate of the configuration file should be committed
